@@ -1,0 +1,90 @@
+2023-12-01T12:59:19.704Z [info] [proc] Executing command: cmake --version
+2023-12-01T12:59:19.722Z [warning] [proc] The command: cmake --version failed with error: Error: spawn cmake ENOENT
+2023-12-01T12:59:20.158Z [info] [proc] Executing command: cmake -E capabilities
+2023-12-01T12:59:20.165Z [warning] [proc] The command: cmake -E capabilities failed with error: Error: spawn cmake ENOENT
+2023-12-01T12:59:20.290Z [debug] [main] Safe constructing new CMakeProject instance
+2023-12-01T12:59:20.290Z [debug] [variant] Constructing VariantManager
+2023-12-01T12:59:20.291Z [debug] [main] Constructing new CMakeProject instance
+2023-12-01T12:59:20.292Z [debug] [main] Starting CMake Tools second-phase init
+2023-12-01T12:59:20.447Z [info] [variant] Loaded new set of variants
+2023-12-01T12:59:20.453Z [debug] [kit] Reading kits file C:\Users\nebiy\AppData\Local\CMakeTools\cmake-tools-kits.json
+2023-12-01T12:59:20.499Z [info] [kit] Successfully loaded 0 kits from C:\Users\nebiy\AppData\Local\CMakeTools\cmake-tools-kits.json
+2023-12-01T12:59:20.873Z [debug] [kit] Not reading non-existent kits file: c:\Users\nebiy\OneDrive\Desktop\file\.vscode\cmake-kits.json
+2023-12-01T12:59:20.895Z [debug] [main] CMakeProject instance initialization complete.
+2023-12-01T12:59:20.962Z [debug] [main] Not starting CMake driver: no kit selected
+2023-12-01T13:13:20.029Z [debug] [main] Not starting CMake driver: no kit selected
+2023-12-01T13:13:33.434Z [debug] [extension] Deactivate CMakeTools
+no kit selected
+2023-12-01T12:45:19.260Z [debug] [extension] Deactivate CMakeTools
+Files/Common Files/Oracle/Java/javapath for compilers
+2023-11-30T08:15:21.609Z [debug] [kit] Scanning directory C:/WINDOWS for compilers
+2023-11-30T08:15:21.609Z [debug] [kit] Scanning directory C:/WINDOWS/System32/Wbem for compilers
+2023-11-30T08:15:21.610Z [debug] [kit] Scanning directory C:/WINDOWS/System32/WindowsPowerShell/v1.0 for compilers
+2023-11-30T08:15:21.610Z [debug] [kit] Scanning directory C:/WINDOWS/System32/OpenSSH for compilers
+2023-11-30T08:15:21.611Z [debug] [kit] Scanning directory C:/Program Files/Java/jdk-21/bin for compilers
+2023-11-30T08:15:21.611Z [debug] [kit] Scanning directory C:/Program Files/nodejs for compilers
+2023-11-30T08:15:21.612Z [debug] [kit] Scanning directory C:/ProgramData/chocolatey/bin for compilers
+2023-11-30T08:15:21.612Z [debug] [kit] Scanning directory C:/Program Files/Git/cmd for compilers
+2023-11-30T08:15:21.612Z [debug] [kit] Scanning directory C:/Users/nebiy/AppData/Local/Microsoft/WindowsApps for compilers
+2023-11-30T08:15:21.613Z [debug] [kit] Scanning directory C:/Users/nebiy/AppData/Local/Programs/Microsoft VS Code/bin for compilers
+2023-11-30T08:15:21.613Z [debug] [kit] Skipping scan of not existing path C:/Users/nebiy/AppData/Roaming/npm
+2023-11-30T08:15:21.614Z [debug] [kit] Found 0 kits in directory C:/Users/nebiy/AppData/Roaming/npm
+2023-11-30T08:15:21.614Z [debug] [kit] Scanning directory C:/Users/nebiy/AppData/Local/GitHubDesktop/bin for compilers
+2023-11-30T08:15:21.615Z [debug] [kit] Skipping scan of not existing path C:/Program Files/LLVM/bin
+2023-11-30T08:15:21.615Z [debug] [kit] Found 0 kits in directory C:/Program Files/LLVM/bin
+2023-11-30T08:15:21.615Z [debug] [kit] Scanning directory . for compilers
+2023-11-30T08:15:21.616Z [debug] [kit] Skipping scan of not existing path C:/Program Files (x86)/LLVM/bin
+2023-11-30T08:15:21.616Z [debug] [kit] Found 0 kits in directory C:/Program Files (x86)/LLVM/bin
+2023-11-30T08:15:21.616Z [debug] [kit] Skipping scan of not existing path C:/msys64/mingw32/bin
+2023-11-30T08:15:21.616Z [debug] [kit] Found 0 kits in directory C:/msys64/mingw32/bin
+2023-11-30T08:15:21.617Z [debug] [kit] Skipping scan of not existing path C:/msys64/mingw64/bin
+2023-11-30T08:15:21.617Z [debug] [kit] Found 0 kits in directory C:/msys64/mingw64/bin
+2023-11-30T08:15:21.617Z [debug] [kit] Skipping scan of not existing path C:/msys64/clang32/bin
+2023-11-30T08:15:21.618Z [debug] [kit] Found 0 kits in directory C:/msys64/clang32/bin
+2023-11-30T08:15:21.618Z [debug] [kit] Skipping scan of not existing path C:/msys64/clang64/bin
+2023-11-30T08:15:21.619Z [debug] [kit] Found 0 kits in directory C:/msys64/clang64/bin
+2023-11-30T08:15:21.619Z [debug] [kit] Skipping scan of not existing path C:/msys64/clangarm64/bin
+2023-11-30T08:15:21.619Z [debug] [kit] Found 0 kits in directory C:/msys64/clangarm64/bin
+2023-11-30T08:15:21.620Z [debug] [kit] Skipping scan of not existing path C:/msys64/ucrt64/bin
+2023-11-30T08:15:21.620Z [debug] [kit] Found 0 kits in directory C:/msys64/ucrt64/bin
+2023-11-30T08:15:21.621Z [debug] [kit] Scanning directory C:/WINDOWS/system32 for compilers
+2023-11-30T08:15:21.621Z [debug] [kit] Scanning directory C:/WINDOWS/System32/Wbem for compilers
+2023-11-30T08:15:21.622Z [debug] [kit] Scanning directory C:/Program Files/Common Files/Oracle/Java/javapath for compilers
+2023-11-30T08:15:21.622Z [debug] [kit] Scanning directory C:/WINDOWS/System32/WindowsPowerShell/v1.0 for compilers
+2023-11-30T08:15:21.623Z [debug] [kit] Scanning directory C:/WINDOWS/System32/OpenSSH for compilers
+2023-11-30T08:15:21.623Z [debug] [kit] Scanning directory C:/Program Files/nodejs for compilers
+2023-11-30T08:15:21.624Z [debug] [kit] Scanning directory C:/ProgramData/chocolatey/bin for compilers
+2023-11-30T08:15:21.624Z [debug] [kit] Scanning directory C:/Program Files/Java/jdk-21/bin for compilers
+2023-11-30T08:15:21.625Z [debug] [kit] Scanning directory C:/Users/nebiy/AppData/Local/Microsoft/WindowsApps for compilers
+2023-11-30T08:15:21.625Z [debug] [kit] Scanning directory C:/Users/nebiy/AppData/Local/Programs/Microsoft VS Code/bin for compilers
+2023-11-30T08:15:21.626Z [debug] [kit] Scanning directory C:/Program Files/Git/cmd for compilers
+2023-11-30T08:15:21.626Z [debug] [kit] Skipping scan of not existing path C:/Users/nebiy/AppData/Roaming/npm
+2023-11-30T08:15:21.627Z [debug] [kit] Scanning directory C:/Users/nebiy/AppData/Local/GitHubDesktop/bin for compilers
+2023-11-30T08:15:21.627Z [debug] [kit] Scanning directory . for compilers
+2023-11-30T08:15:21.627Z [debug] [kit] Skipping scan of not existing path C:/Program Files/LLVM/bin
+2023-11-30T08:15:21.628Z [debug] [kit] Skipping scan of not existing path C:/msys64/mingw32/bin
+2023-11-30T08:15:21.628Z [debug] [kit] Skipping scan of not existing path C:/Program Files (x86)/LLVM/bin
+2023-11-30T08:15:21.628Z [debug] [kit] Skipping scan of not existing path C:/msys64/mingw64/bin
+2023-11-30T08:15:21.629Z [debug] [kit] Skipping scan of not existing path C:/msys64/clang64/bin
+2023-11-30T08:15:21.629Z [debug] [kit] Skipping scan of not existing path C:/msys64/clang32/bin
+2023-11-30T08:15:21.630Z [debug] [kit] Skipping scan of not existing path C:/msys64/clangarm64/bin
+2023-11-30T08:15:21.630Z [debug] [kit] Skipping scan of not existing path C:/msys64/ucrt64/bin
+2023-11-30T08:15:21.630Z [debug] [kit] Scanning directory C:/WINDOWS for compilers
+2023-11-30T08:15:21.644Z [debug] [kit] Found 0 kits in directory C:/WINDOWS
+2023-11-30T08:15:21.645Z [debug] [kit] Found 0 kits in directory C:/Program Files/Common Files/Oracle/Java/javapath
+2023-11-30T08:15:21.649Z [debug] [kit] Found 0 kits in directory C:/WINDOWS/System32/WindowsPowerShell/v1.0
+2023-11-30T08:15:21.651Z [debug] [kit] Found 0 kits in directory C:/WINDOWS/System32/OpenSSH
+2023-11-30T08:15:21.688Z [debug] [kit] Found 0 kits in directory C:/WINDOWS/System32/Wbem
+2023-11-30T08:15:21.688Z [debug] [kit] Found 0 kits in directory C:/ProgramData/chocolatey/bin
+2023-11-30T08:15:21.689Z [debug] [kit] Found 0 kits in directory C:/Program Files/nodejs
+2023-11-30T08:15:21.690Z [debug] [kit] Found 0 kits in directory C:/Program Files/Git/cmd
+2023-11-30T08:15:21.690Z [debug] [kit] Found 0 kits in directory C:/Users/nebiy/AppData/Local/Programs/Microsoft VS Code/bin
+2023-11-30T08:15:21.693Z [debug] [kit] Found 0 kits in directory C:/Users/nebiy/AppData/Local/Microsoft/WindowsApps
+2023-11-30T08:15:21.693Z [debug] [kit] Found 0 kits in directory C:/Users/nebiy/AppData/Local/GitHubDesktop/bin
+2023-11-30T08:15:21.696Z [debug] [kit] Found 0 kits in directory .
+2023-11-30T08:15:21.707Z [debug] [kit] Found 0 kits in directory C:/Program Files/Java/jdk-21/bin
+2023-11-30T08:15:21.986Z [debug] [kit] Found 0 kits in directory C:/WINDOWS/system32
+2023-11-30T08:15:21.987Z [debug] [kitsController] Saving kits to C:\Users\nebiy\AppData\Local\CMakeTools\cmake-tools-kits.json
+2023-11-30T08:15:21.988Z [debug] [kitsController] Saving new kits to C:\Users\nebiy\AppData\Local\CMakeTools\cmake-tools-kits.json
+2023-11-30T08:22:50.941Z [debug] [main] Not starting CMake driver: no kit selected
+2023-11-30T08:23:51.347Z [debug] [extension] Deactivate CMakeTools
