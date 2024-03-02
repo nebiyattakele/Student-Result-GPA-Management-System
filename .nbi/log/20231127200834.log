@@ -1,0 +1,477 @@
+[2023-11-27 20:08:34.226]: entering -- org.netbeans.installer.Installer.main():61
+[2023-11-27 20:08:34.226]: initializing the installer engine
+[2023-11-27 20:08:34.226]:     entering -- org.netbeans.installer.Installer.<init>():96
+[2023-11-27 20:08:34.226]:     ... initializing ErrorHandler
+[2023-11-27 20:08:34.237]:     ... end of ErrorHandler initialization
+[2023-11-27 20:08:34.239]:     exiting -- org.netbeans.installer.Installer.<init>():96
+[2023-11-27 20:08:34.239]:     entering -- org.netbeans.installer.Installer.<init>():97
+[2023-11-27 20:08:34.239]:     dumping target system information
+[2023-11-27 20:08:34.239]:         system properties:
+[2023-11-27 20:08:34.241]:             file.encoding => UTF-8
+[2023-11-27 20:08:34.241]:             file.separator => \
+[2023-11-27 20:08:34.241]:             java.class.path => C:\Users\nebiy\AppData\Local\Temp\\NBI24910.tmp\bundle.jar
+[2023-11-27 20:08:34.241]:             java.class.version => 65.0
+[2023-11-27 20:08:34.241]:             java.home => C:\Program Files\Java\jdk-21
+[2023-11-27 20:08:34.241]:             java.io.tmpdir => C:\Users\nebiy\AppData\Local\Temp\
+[2023-11-27 20:08:34.241]:             java.library.path => C:\Program Files\Java\jdk-21\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Program Files\Common Files\Oracle\Java\javapath;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\Java\jdk-21\bin;C:\Program Files\nodejs\;C:\ProgramData\chocolatey\bin;C:\Program Files\Git\cmd;C:\Users\nebiy\AppData\Local\Microsoft\WindowsApps;C:\Users\nebiy\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\nebiy\AppData\Local\GitHubDesktop\bin;C:\Users\nebiy\AppData\Roaming\npm;.
+[2023-11-27 20:08:34.241]:             java.runtime.name => Java(TM) SE Runtime Environment
+[2023-11-27 20:08:34.241]:             java.runtime.version => 21.0.1+12-LTS-29
+[2023-11-27 20:08:34.241]:             java.specification.name => Java Platform API Specification
+[2023-11-27 20:08:34.241]:             java.specification.vendor => Oracle Corporation
+[2023-11-27 20:08:34.241]:             java.specification.version => 21
+[2023-11-27 20:08:34.241]:             java.vendor => Oracle Corporation
+[2023-11-27 20:08:34.241]:             java.vendor.url => https://java.oracle.com/
+[2023-11-27 20:08:34.241]:             java.vendor.url.bug => https://bugreport.java.com/bugreport/
+[2023-11-27 20:08:34.241]:             java.version => 21.0.1
+[2023-11-27 20:08:34.241]:             java.version.date => 2023-10-17
+[2023-11-27 20:08:34.247]:             java.vm.compressedOopsMode => Zero based
+[2023-11-27 20:08:34.247]:             java.vm.info => mixed mode, sharing
+[2023-11-27 20:08:34.247]:             java.vm.name => Java HotSpot(TM) 64-Bit Server VM
+[2023-11-27 20:08:34.247]:             java.vm.specification.name => Java Virtual Machine Specification
+[2023-11-27 20:08:34.247]:             java.vm.specification.vendor => Oracle Corporation
+[2023-11-27 20:08:34.247]:             java.vm.specification.version => 21
+[2023-11-27 20:08:34.247]:             java.vm.vendor => Oracle Corporation
+[2023-11-27 20:08:34.249]:             java.vm.version => 21.0.1+12-LTS-29
+[2023-11-27 20:08:34.249]:             jdk.debug => release
+[2023-11-27 20:08:34.249]:             line.separator => 
+[2023-11-27 20:08:34.249]:             native.encoding => Cp1252
+[2023-11-27 20:08:34.249]:             netbeans.default_cachedir_root => C:\Users\nebiy\AppData\Local\NetBeans\Cache
+[2023-11-27 20:08:34.249]:             netbeans.default_userdir_root => C:\Users\nebiy\AppData\Roaming\NetBeans
+[2023-11-27 20:08:34.249]:             os.arch => amd64
+[2023-11-27 20:08:34.249]:             os.name => Windows 11
+[2023-11-27 20:08:34.249]:             os.version => 10.0
+[2023-11-27 20:08:34.249]:             path.separator => ;
+[2023-11-27 20:08:34.249]:             stderr.encoding => Cp1252
+[2023-11-27 20:08:34.249]:             stdout.encoding => Cp1252
+[2023-11-27 20:08:34.249]:             sun.arch.data.model => 64
+[2023-11-27 20:08:34.249]:             sun.boot.library.path => C:\Program Files\Java\jdk-21\bin
+[2023-11-27 20:08:34.249]:             sun.cpu.endian => little
+[2023-11-27 20:08:34.249]:             sun.cpu.isalist => amd64
+[2023-11-27 20:08:34.249]:             sun.io.unicode.encoding => UnicodeLittle
+[2023-11-27 20:08:34.249]:             sun.java.command => org.netbeans.installer.Installer
+[2023-11-27 20:08:34.249]:             sun.java.launcher => SUN_STANDARD
+[2023-11-27 20:08:34.249]:             sun.jnu.encoding => Cp1252
+[2023-11-27 20:08:34.249]:             sun.management.compiler => HotSpot 64-Bit Tiered Compilers
+[2023-11-27 20:08:34.249]:             sun.os.patch.level => 
+[2023-11-27 20:08:34.255]:             user.country => US
+[2023-11-27 20:08:34.255]:             user.dir => C:\Users\nebiy\Downloads
+[2023-11-27 20:08:34.255]:             user.home => C:\Users\nebiy
+[2023-11-27 20:08:34.255]:             user.language => en
+[2023-11-27 20:08:34.255]:             user.name => Nebiyat
+[2023-11-27 20:08:34.255]:             user.script => 
+[2023-11-27 20:08:34.255]:             user.timezone => Africa/Addis_Ababa
+[2023-11-27 20:08:34.255]:             user.variant => 
+[2023-11-27 20:08:34.255]:     ... end of target system information
+[2023-11-27 20:08:34.255]:     exiting -- org.netbeans.installer.Installer.<init>():97
+[2023-11-27 20:08:34.309]:     loading jni library
+[2023-11-27 20:08:34.309]:         library resource path: native/jnilib/windows/windows-x64.dll
+[2023-11-27 20:08:34.432]:         library file path: C:\Users\nebiy\AppData\Local\Temp\nbi-5866959942044902557.tmp
+[2023-11-27 20:08:34.463]:         ... successfully loaded the library
+[2023-11-27 20:08:34.463]:     entering -- org.netbeans.installer.Installer.<init>():102
+[2023-11-27 20:08:34.463]:     parsing command-line arguments
+[2023-11-27 20:08:34.463]:         ... no command line arguments were specified
+[2023-11-27 20:08:34.463]:     ... finished parsing command line arguments
+[2023-11-27 20:08:34.463]:     exiting -- org.netbeans.installer.Installer.<init>():102
+[2023-11-27 20:08:34.463]:     entering -- org.netbeans.installer.Installer.<init>():103
+[2023-11-27 20:08:34.463]:     loading engine properties
+[2023-11-27 20:08:34.463]:         loading engine properties
+[2023-11-27 20:08:34.474]:             loading nbi.wizard.ui.swing.frame.width.default => 600
+[2023-11-27 20:08:34.474]:             loading nbi.wizard.ui.swing.frame.width.gtk => 704
+[2023-11-27 20:08:34.474]:             loading nbi.wizard.ui.swing.frame.head.right.image => resource:org/netbeans/installer/wizard/wizard-description-background.png
+[2023-11-27 20:08:34.474]:             loading nbi.wizard.ui.swing.frame.minimum.width.nimbus => 624
+[2023-11-27 20:08:34.474]:             loading nbi.wizard.ui.swing.frame.minimum.height.win.xp => 450
+[2023-11-27 20:08:34.474]:             loading nbi.wizard.ui.swing.frame.minimum.height.nimbus => 512
+[2023-11-27 20:08:34.474]:             loading nbi.wizard.ui.swing.frame.title.prefix => Apache NetBeans IDE Installer
+[2023-11-27 20:08:34.474]:             loading nbi.wizard.ui.swing.frame.width.nimbus => 624
+[2023-11-27 20:08:34.474]:             loading nbi.wizard.ui.swing.frame.width.win.xp => 600
+[2023-11-27 20:08:34.474]:             loading nbi.overall.license.jdk5.resource => org/netbeans/installer/product/components/netbeans-license-jdk5.txt
+[2023-11-27 20:08:34.474]:             loading nbi.wizard.ui.swing.frame.minimum.height.win.classic => 442
+[2023-11-27 20:08:34.474]:             loading nbi.overall.license.jtb.resource => org/netbeans/installer/product/components/netbeans-license-jtb.txt
+[2023-11-27 20:08:34.474]:             loading nbi.wizard.ui.swing.frame.height.motif => 470
+[2023-11-27 20:08:34.474]:             loading nbi.wizard.ui.swing.frame.minimum.width.default => 600
+[2023-11-27 20:08:34.474]:             loading nbi.wizard.ui.swing.frame.height.aqua => 480
+[2023-11-27 20:08:34.474]:             loading nbi.wizard.ui.swing.frame.minimum.width.win.xp => 600
+[2023-11-27 20:08:34.474]:             loading nbi.overall.license.jdk6.resource => org/netbeans/installer/product/components/netbeans-license-jdk6.txt
+[2023-11-27 20:08:34.474]:             loading nbi.wizard.ui.swing.frame.minimum.height.aqua => 480
+[2023-11-27 20:08:34.474]:             loading nbi.wizard.ui.swing.frame.minimum.height.default => 500
+[2023-11-27 20:08:34.474]:             loading nbi.overall.license.mysql.resource => org/netbeans/installer/product/components/netbeans-license-mysql.txt
+[2023-11-27 20:08:34.474]:             loading nbi.product.suggest.install => true
+[2023-11-27 20:08:34.474]:             loading nbi.wizard.ui.swing.frame.icon => resource:org/netbeans/installer/wizard/wizard-icon.png
+[2023-11-27 20:08:34.474]:             loading nbi.wizard.ui.swing.frame.width.aqua => 640
+[2023-11-27 20:08:34.474]:             loading nbi.wizard.ui.swing.frame.minimum.height.motif => 470
+[2023-11-27 20:08:34.474]:             loading nbi.wizard.ui.swing.frame.minimum.height.gtk => 528
+[2023-11-27 20:08:34.474]:             loading nbi.product.remove.corrupted.products.silently => true
+[2023-11-27 20:08:34.474]:             loading nbi.wizard.ui.swing.frame.width.motif => 624
+[2023-11-27 20:08:34.474]:             loading nbi.wizard.ui.swing.frame.minimum.width.win.classic => 588
+[2023-11-27 20:08:34.474]:             loading nbi.wizard.ui.swing.welcome.left.bottom.image => resource:org/netbeans/installer/wizard/components/panels/netbeans/resources/welcome-left-bottom.png
+[2023-11-27 20:08:34.474]:             loading nbi.macosx.application.directory.name => NetBeans IDE Installer
+[2023-11-27 20:08:34.474]:             loading nbi.overall.license.resource => org/netbeans/installer/product/components/netbeans-license.txt
+[2023-11-27 20:08:34.474]:             loading nbi.wizard.ui.swing.frame.height.gtk => 528
+[2023-11-27 20:08:34.474]:             loading nbi.wizard.ui.swing.frame.minimum.width.metal => 624
+[2023-11-27 20:08:34.474]:             loading nbi.wizard.ui.swing.frame.minimum.width.motif => 624
+[2023-11-27 20:08:34.474]:             loading nbi.wizard.ui.swing.frame.height.metal => 470
+[2023-11-27 20:08:34.474]:             loading nbi.wizard.ui.swing.frame.minimum.width.gtk => 704
+[2023-11-27 20:08:34.474]:             loading nbi.junit.license.resource => org/netbeans/installer/product/components/junit-license.txt
+[2023-11-27 20:08:34.474]:             loading nbi.wizard.ui.swing.frame.width.metal => 624
+[2023-11-27 20:08:34.474]:             loading nbi.wizard.ui.swing.frame.height.default => 500
+[2023-11-27 20:08:34.474]:             loading nbi.wizard.ui.swing.frame.height.win.classic => 442
+[2023-11-27 20:08:34.474]:             loading nbi.wizard.ui.swing.frame.height.win.xp => 450
+[2023-11-27 20:08:34.474]:             loading nbi.wizard.ui.swing.frame.height.nimbus => 512
+[2023-11-27 20:08:34.474]:             loading nbi.overall.license.javafx.resource => org/netbeans/installer/product/components/netbeans-license-javafx.txt
+[2023-11-27 20:08:34.474]:             loading nbi.wizard.ui.swing.frame.title.pattern => {0}
+[2023-11-27 20:08:34.474]:             loading nbi.wizard.ui.swing.frame.width.win.classic => 588
+[2023-11-27 20:08:34.474]:             loading nbi.wizard.ui.swing.frame.minimum.height.metal => 470
+[2023-11-27 20:08:34.474]:             loading nbi.wizard.ui.swing.frame.minimum.width.aqua => 640
+[2023-11-27 20:08:34.474]:     ... finished loading engine properties
+[2023-11-27 20:08:34.474]:     exiting -- org.netbeans.installer.Installer.<init>():103
+[2023-11-27 20:08:34.474]:     initializing the local directory
+[2023-11-27 20:08:34.474]:         ... custom local directory was not specified, using the default
+[2023-11-27 20:08:34.474]:         ... local directory: C:\Users\nebiy\.nbi
+[2023-11-27 20:08:34.484]:     ... finished initializing local directory
+[2023-11-27 20:08:34.515]:     entering -- org.netbeans.installer.Installer.<init>():109
+[2023-11-27 20:08:34.515]:     ... initializing DownloadManager
+[2023-11-27 20:08:34.515]:         file not exist, queue is empty!
+[2023-11-27 20:08:34.525]:     ... end of initializing DownloadManager
+[2023-11-27 20:08:34.525]:     exiting -- org.netbeans.installer.Installer.<init>():109
+[2023-11-27 20:08:34.525]:     entering -- org.netbeans.installer.Installer.<init>():110
+[2023-11-27 20:08:34.525]:     ... initializing Registry
+[2023-11-27 20:08:34.535]:     ... end of initializing ErrorHandler
+[2023-11-27 20:08:34.535]:     exiting -- org.netbeans.installer.Installer.<init>():110
+[2023-11-27 20:08:34.535]:     entering -- org.netbeans.installer.Installer.<init>():111
+[2023-11-27 20:08:34.535]:     ... initializing Wizard
+[2023-11-27 20:08:34.779]:         ... loading registry from resource:data/registry.xml
+[2023-11-27 20:08:34.963]:         entering -- org.netbeans.installer.product.Registry.loadProductRegistry():982
+[2023-11-27 20:08:34.963]:         validating previous installations
+[2023-11-27 20:08:34.963]:         ... validating installations finished
+[2023-11-27 20:08:34.963]:         exiting -- org.netbeans.installer.product.Registry.loadProductRegistry():982
+[2023-11-27 20:08:34.974]:         Can`t load message in bundle org.netbeans.installer.wizard.components.panels.netbeans.Bundle for key NPrISP.installation.folders using [jdk.internal.loader.ClassLoaders$AppClassLoader@70dea4e] classloader
+[2023-11-27 20:08:34.994]:     ... end of initializing Wizard
+[2023-11-27 20:08:34.994]:     exiting -- org.netbeans.installer.Installer.<init>():111
+[2023-11-27 20:08:34.994]:     creating lock file
+[2023-11-27 20:08:34.994]:         ... lock file already exists at C:\Users\nebiy\.nbi\.nbilock
+[2023-11-27 20:08:34.994]:         ... to skip lock file check run installer with --ignore-lock argument
+[2023-11-27 20:08:35.004]:         ... initializing look and feel
+[2023-11-27 20:08:35.004]:             ... custom look and feel class name was not specified, using system default
+[2023-11-27 20:08:35.127]:             ... class name: com.sun.java.swing.plaf.windows.WindowsLookAndFeel
+[2023-11-27 20:08:35.127]:             ... get installed L&Fs
+[2023-11-27 20:08:35.198]:             ... set specified L&F
+[2023-11-27 20:08:35.258]:             ... check headless
+[2023-11-27 20:08:35.258]:             ... creating JFileChooser object to check possible issues with UI
+[2023-11-27 20:08:36.926]:             ... getting default Toolkit to check possible issues with UI
+[2023-11-27 20:08:36.926]:             ... creating JProgressBar object to check possible issues with UI
+[2023-11-27 20:08:36.936]:             ... all UI checks done
+[2023-11-27 20:08:36.936]:             ... L&F is set
+[2023-11-27 20:08:36.936]:         ... initializing L&F finished
+[2023-11-27 20:08:36.936]:         ... showing Yes/No dialog
+[2023-11-27 20:08:36.936]:             title: NetBeans Installer lock file exists
+[2023-11-27 20:08:36.936]:             message: The installer lock file exists at C:\Users\nebiy\.nbi\.nbilock
+[2023-11-27 20:08:36.936]:             
+[2023-11-27 20:08:36.936]:             It means that either another instance of the installer is already running or the previous installation was not finished correctly.
+[2023-11-27 20:08:36.936]:             It is not recommended that you run multiple instances at the same time since it can result in installer data corruption.
+[2023-11-27 20:08:36.936]:             
+[2023-11-27 20:08:36.936]:             If you are sure that no other instance is running at the moment, click "Yes" to proceed otherwise click "No" to exit the installer.
+[2023-11-27 20:08:43.571]:         ... dialog closed, choice : yes
+[2023-11-27 20:08:43.571]:     finished creating lock file
+[2023-11-27 20:08:43.571]: ... finished initializing the engine
+[2023-11-27 20:08:43.571]: exiting -- org.netbeans.installer.Installer.main():61
+[2023-11-27 20:08:43.571]: entering -- org.netbeans.installer.Installer.main():61
+[2023-11-27 20:08:43.571]: starting the installer
+[2023-11-27 20:08:43.809]:     NameResolver - to parse &Help!
+[2023-11-27 20:08:43.816]:     NameResolver - to parse < &Back
+[2023-11-27 20:08:43.820]:     NameResolver - to parse &Next >
+[2023-11-27 20:08:43.822]:     NameResolver - to parse Cancel
+[2023-11-27 20:08:43.822]:     NameResolver - to parse Configuring the Installer...
+[2023-11-27 20:08:43.833]:     NameResolver - to parse Configuring the Installer...
+[2023-11-27 20:08:43.838]:     NameResolver - to parse Configuring the Installer...
+[2023-11-27 20:08:43.839]:     NameResolver - to parse Configuring the Installer...
+[2023-11-27 20:08:43.839]:     NameResolver - to parse Please wait while Apache NetBeans IDE installer initializes
+[2023-11-27 20:08:43.888]:     NameResolver - to parse Configuring the Installer...
+[2023-11-27 20:08:43.888]:     NameResolver - to parse Please wait while Apache NetBeans IDE installer initializes
+[2023-11-27 20:08:43.888]: ... finished starting the installer
+[2023-11-27 20:08:43.888]: exiting -- org.netbeans.installer.Installer.main():61
+[2023-11-27 20:08:43.888]: NameResolver - to parse Configuring the Installer...
+[2023-11-27 20:08:43.899]: entering -- org.netbeans.installer.wizard.components.actions.InitializeRegistryAction.execute():53
+[2023-11-27 20:08:43.899]: initializing product registry
+[2023-11-27 20:08:43.899]:     entering -- org.netbeans.installer.product.Registry.initializeRegistry():171
+[2023-11-27 20:08:43.899]:     initializing product registry properties
+[2023-11-27 20:08:43.899]:         initializing local product cache directory
+[2023-11-27 20:08:43.899]:         ... C:\Users\nebiy\.nbi\product-cache
+[2023-11-27 20:08:43.899]:         initializing local product registry file
+[2023-11-27 20:08:43.899]:             ... C:\Users\nebiy\.nbi\registry.xml
+[2023-11-27 20:08:43.899]:             initializing local product registry stub uri
+[2023-11-27 20:08:43.899]:             ... resource:org/netbeans/installer/product/default-registry.xml
+[2023-11-27 20:08:43.899]:             initializing bundled product registry uri
+[2023-11-27 20:08:43.899]:             ... resource:data/registry.xml
+[2023-11-27 20:08:43.899]:             initializing product registry schema uri
+[2023-11-27 20:08:43.899]:             ... resource:org/netbeans/installer/product/registry.xsd
+[2023-11-27 20:08:43.899]:             initializing remote product registries uris
+[2023-11-27 20:08:43.899]:             initializing state file schema uri
+[2023-11-27 20:08:43.899]:             ... resource:org/netbeans/installer/product/state-file.xsd
+[2023-11-27 20:08:43.899]:             initializing default state file uri
+[2023-11-27 20:08:43.899]:             ... resource:org/netbeans/installer/product/default-state-file.xml
+[2023-11-27 20:08:43.899]:             initializing target platform
+[2023-11-27 20:08:43.899]:             ... windows-x64
+[2023-11-27 20:08:43.899]:     initializing product registry properties
+[2023-11-27 20:08:43.899]:     exiting -- org.netbeans.installer.product.Registry.initializeRegistry():171
+[2023-11-27 20:08:43.909]:     ... loading registry from file:/C:/Users/nebiy/.nbi/registry.xml
+[2023-11-27 20:08:43.942]:     entering -- org.netbeans.installer.product.Registry.loadProductRegistry():982
+[2023-11-27 20:08:43.942]:     validating previous installations
+[2023-11-27 20:08:43.942]:     ... validating installations finished
+[2023-11-27 20:08:43.942]:     exiting -- org.netbeans.installer.product.Registry.loadProductRegistry():982
+[2023-11-27 20:08:43.942]:     ... loading registry from resource:data/registry.xml
+[2023-11-27 20:08:44.002]:     entering -- org.netbeans.installer.product.Registry.loadProductRegistry():982
+[2023-11-27 20:08:44.002]:     validating previous installations
+[2023-11-27 20:08:44.002]:     ... validating installations finished
+[2023-11-27 20:08:44.002]:     exiting -- org.netbeans.installer.product.Registry.loadProductRegistry():982
+[2023-11-27 20:08:44.002]: ... product registry initialization complete
+[2023-11-27 20:08:44.002]: exiting -- org.netbeans.installer.wizard.components.actions.InitializeRegistryAction.execute():53
+[2023-11-27 20:08:44.011]: NameResolver - to parse Extracting configuration logic for {0}
+[2023-11-27 20:08:44.225]: NameResolver - to parse Extracting configuration logic for {0}
+[2023-11-27 20:08:44.436]: NameResolver - to parse Extracting configuration logic for {0}
+[2023-11-27 20:08:44.647]: NameResolver - to parse Extracting configuration logic for {0}
+[2023-11-27 20:08:44.868]: NameResolver - to parse Extracting configuration logic for {0}
+[2023-11-27 20:08:45.076]: NameResolver - to parse Extracting configuration logic for {0}
+[2023-11-27 20:08:45.366]: entering -- org.netbeans.installer.wizard.components.actions.netbeans.NbInitializationAction.execute():116
+[2023-11-27 20:08:45.366]: search for all java locations
+[2023-11-27 20:08:45.569]:     checking for possible java locations in windows registry
+[2023-11-27 20:08:45.569]:         ... alternative registry view is also supported
+[2023-11-27 20:08:45.569]:     ... finished
+[2023-11-27 20:08:45.569]:     checking for possible java locations in environment
+[2023-11-27 20:08:45.569]:     ... finished
+[2023-11-27 20:08:45.569]:     NameResolver - to parse $S{java.home}
+[2023-11-27 20:08:45.569]:     NameResolver - to parse $S{java.home}/..
+[2023-11-27 20:08:45.579]:     NameResolver - to parse $N{install}
+[2023-11-27 20:08:45.579]:           --- parsed to C:\Program Files
+[2023-11-27 20:08:45.586]:     NameResolver - to parse $N{install}/Java
+[2023-11-27 20:08:45.588]:           --- parsed to C:\Program Files/Java
+[2023-11-27 20:08:45.589]:     investigating java home candidate: C:\Program Files\Java\jdk-21
+[2023-11-27 20:08:45.589]:         executing command: C:\Program Files\Java\jdk-21\bin\java.exe -classpath C:\Users\nebiy\.nbi\tmp TestJDK, in directory: .
+[2023-11-27 20:08:45.826]:             [stdout]: 21.0.1
+[2023-11-27 20:08:45.826]:             [stdout]: 21.0.1+12-LTS-29
+[2023-11-27 20:08:45.826]:             [stdout]: Oracle Corporation
+[2023-11-27 20:08:45.826]:             [stdout]: Windows 11
+[2023-11-27 20:08:45.826]:             [stdout]: amd64
+[2023-11-27 20:08:45.826]:             [return]: 0
+[2023-11-27 20:08:45.826]:         ... command execution finished
+[2023-11-27 20:08:45.836]:         ... java.version    = 21.0.1
+[2023-11-27 20:08:45.836]:         ... java.vm.version = 21.0.1+12-LTS-29
+[2023-11-27 20:08:45.836]:         ... java.vendor     = Oracle Corporation
+[2023-11-27 20:08:45.846]:         ... os.name         = Windows 11
+[2023-11-27 20:08:45.846]:         ... os.arch         = amd64
+[2023-11-27 20:08:45.846]:         ... version string : 21.0.1+12-LTS-29
+[2023-11-27 20:08:45.846]:         ... put jdk info to the Java map
+[2023-11-27 20:08:45.846]:     ... parsed java: 21.0.1.0.0 by Oracle Corporation; final=true
+[2023-11-27 20:08:45.855]:     investigating java home candidate: C:\Program Files\Java\jdk-21\bin
+[2023-11-27 20:08:45.863]:     investigating java home candidate: C:\Program Files\Java\jdk-21\conf
+[2023-11-27 20:08:45.870]:     investigating java home candidate: C:\Program Files\Java\jdk-21\include
+[2023-11-27 20:08:45.877]:     investigating java home candidate: C:\Program Files\Java\jdk-21\jmods
+[2023-11-27 20:08:45.886]:     investigating java home candidate: C:\Program Files\Java\jdk-21\legal
+[2023-11-27 20:08:45.894]:     investigating java home candidate: C:\Program Files\Java\jdk-21\lib
+[2023-11-27 20:08:45.901]:     investigating java home candidate: C:\Program Files\Java
+[2023-11-27 20:08:45.908]:     investigating java home candidate: C:\Program Files\Java\jdk-21
+[2023-11-27 20:08:45.908]:     ... parsed java: 21.0.1.0.0 by Oracle Corporation; final=true
+[2023-11-27 20:08:45.915]:     investigating java home candidate: C:\Program Files
+[2023-11-27 20:08:45.922]:     investigating java home candidate: C:\Program Files\7-Zip
+[2023-11-27 20:08:45.929]:     investigating java home candidate: C:\Program Files\bilibili
+[2023-11-27 20:08:45.937]:     investigating java home candidate: C:\Program Files\Bonjour
+[2023-11-27 20:08:45.945]:     investigating java home candidate: C:\Program Files\CodeBlocks
+[2023-11-27 20:08:45.952]:     investigating java home candidate: C:\Program Files\Common Files
+[2023-11-27 20:08:45.959]:     investigating java home candidate: C:\Program Files\Duet
+[2023-11-27 20:08:45.966]:     investigating java home candidate: C:\Program Files\Git
+[2023-11-27 20:08:45.973]:     investigating java home candidate: C:\Program Files\Google
+[2023-11-27 20:08:45.981]:     investigating java home candidate: C:\Program Files\HP
+[2023-11-27 20:08:45.989]:     investigating java home candidate: C:\Program Files\HPCommRecovery
+[2023-11-27 20:08:45.997]:     investigating java home candidate: C:\Program Files\Internet Explorer
+[2023-11-27 20:08:46.004]:     investigating java home candidate: C:\Program Files\Java
+[2023-11-27 20:08:46.012]:     investigating java home candidate: C:\Program Files\McAfee
+[2023-11-27 20:08:46.019]:     investigating java home candidate: C:\Program Files\McAfee.com
+[2023-11-27 20:08:46.027]:     investigating java home candidate: C:\Program Files\Microsoft
+[2023-11-27 20:08:46.034]:     investigating java home candidate: C:\Program Files\Microsoft Office
+[2023-11-27 20:08:46.042]:     investigating java home candidate: C:\Program Files\Microsoft Office 15
+[2023-11-27 20:08:46.048]:     investigating java home candidate: C:\Program Files\Microsoft Silverlight
+[2023-11-27 20:08:46.058]:     investigating java home candidate: C:\Program Files\Microsoft Update Health Tools
+[2023-11-27 20:08:46.065]:     investigating java home candidate: C:\Program Files\ModifiableWindowsApps
+[2023-11-27 20:08:46.073]:     investigating java home candidate: C:\Program Files\National Instruments
+[2023-11-27 20:08:46.081]:     investigating java home candidate: C:\Program Files\nodejs
+[2023-11-27 20:08:46.088]:     investigating java home candidate: C:\Program Files\Online Services
+[2023-11-27 20:08:46.095]:     investigating java home candidate: C:\Program Files\Uninstall Information
+[2023-11-27 20:08:46.103]:     investigating java home candidate: C:\Program Files\VideoLAN
+[2023-11-27 20:08:46.110]:     investigating java home candidate: C:\Program Files\Windows Defender
+[2023-11-27 20:08:46.121]:     investigating java home candidate: C:\Program Files\Windows Defender Advanced Threat Protection
+[2023-11-27 20:08:46.129]:     investigating java home candidate: C:\Program Files\Windows Mail
+[2023-11-27 20:08:46.136]:     investigating java home candidate: C:\Program Files\Windows Media Player
+[2023-11-27 20:08:46.144]:     investigating java home candidate: C:\Program Files\Windows NT
+[2023-11-27 20:08:46.153]:     investigating java home candidate: C:\Program Files\Windows Photo Viewer
+[2023-11-27 20:08:46.159]:     investigating java home candidate: C:\Program Files\Windows Sidebar
+[2023-11-27 20:08:46.166]:     investigating java home candidate: C:\Program Files\WindowsApps
+[2023-11-27 20:08:46.177]:     investigating java home candidate: C:\Program Files\WindowsPowerShell
+[2023-11-27 20:08:46.186]:     investigating java home candidate: C:\Program Files\WinRAR
+[2023-11-27 20:08:46.193]:     investigating java home candidate: C:\Program Files\Java
+[2023-11-27 20:08:46.200]:     investigating java home candidate: C:\Program Files\Java\jdk-21
+[2023-11-27 20:08:46.200]:     ... parsed java: 21.0.1.0.0 by Oracle Corporation; final=true
+[2023-11-27 20:08:46.407]: ... end of search for all java locations
+[2023-11-27 20:08:46.407]: exiting -- org.netbeans.installer.wizard.components.actions.netbeans.NbInitializationAction.execute():116
+[2023-11-27 20:08:46.407]: ... bundledProductSkip = null
+[2023-11-27 20:08:46.407]: ... bundledProductToInstall = null
+[2023-11-27 20:08:46.471]: NameResolver - to parse resource:org/netbeans/installer/wizard/components/panels/netbeans/resources/welcome-left-bottom.png
+[2023-11-27 20:08:46.488]: NameResolver - to parse &Help!
+[2023-11-27 20:08:46.488]: NameResolver - to parse < &Back
+[2023-11-27 20:08:46.488]: NameResolver - to parse &Next >
+[2023-11-27 20:08:46.488]: NameResolver - to parse Cancel
+[2023-11-27 20:08:46.488]: NameResolver - to parse <html><h2 style="color: #FF8E00; bold">Welcome to the Apache NetBeans IDE 19 Installer</h2>
+[2023-11-27 20:08:46.488]: NameResolver - to parse </html>
+[2023-11-27 20:08:46.488]: NameResolver - to parse text/html
+[2023-11-27 20:08:46.558]: NameResolver - to parse <html>
+[2023-11-27 20:08:46.558]: NameResolver - to parse The installer will install the NetBeans IDE with the following packs and runtimes.<br>Click Customize to select the packs and runtimes to install.<br><br>
+[2023-11-27 20:08:46.558]: NameResolver - to parse text/html
+[2023-11-27 20:08:46.569]: NameResolver - to parse <html>
+[2023-11-27 20:08:46.569]: NameResolver - to parse {0}<br>
+[2023-11-27 20:08:46.569]: NameResolver - to parse {0}<br>
+[2023-11-27 20:08:46.569]: NameResolver - to parse {0}<br>
+[2023-11-27 20:08:46.569]: NameResolver - to parse {0}<br>
+[2023-11-27 20:08:46.569]: NameResolver - to parse {0}<br>
+[2023-11-27 20:08:46.569]: NameResolver - to parse </html>
+[2023-11-27 20:08:46.569]: NameResolver - to parse text/html
+[2023-11-27 20:08:46.579]: NameResolver - to parse &Customize...
+[2023-11-27 20:08:46.589]: NameResolver - to parse Installation Size: {0}
+[2023-11-27 20:08:46.589]: NameResolver - to parse Insufficient disk space for extracting the installation data. Additional {1} is required in {0}.
+[2023-11-27 20:08:46.589]: NameResolver - to parse $N{install}/NetBeans-19
+[2023-11-27 20:08:46.599]:       --- parsed to C:\Program Files/NetBeans-19
+[2023-11-27 20:08:46.599]: NameResolver - to parse 1.8.0.0.0
+[2023-11-27 20:08:46.599]: NameResolver - to parse 500.0.0
+[2023-11-27 20:08:46.599]: NameResolver - to parse .*
+[2023-11-27 20:08:46.599]: NameResolver - to parse false
+[2023-11-27 20:08:46.610]: NameResolver - to parse false
+[2023-11-27 20:08:46.610]: ... loading registry from resource:data/registry.xml
+[2023-11-27 20:08:46.671]: entering -- org.netbeans.installer.product.Registry.loadProductRegistry():982
+[2023-11-27 20:08:46.671]: validating previous installations
+[2023-11-27 20:08:46.671]: ... validating installations finished
+[2023-11-27 20:08:46.671]: exiting -- org.netbeans.installer.product.Registry.loadProductRegistry():982
+[2023-11-27 20:08:46.671]: NameResolver - to parse false
+[2023-11-27 20:08:46.671]: ... use Java from the first item in the overall list: C:\Program Files\Java\jdk-21
+[2023-11-27 20:08:46.671]: ... use Java that is already selected for the product: C:\Program Files\Java\jdk-21
+[2023-11-27 20:08:46.681]: NameResolver - to parse Insufficient disk space for extracting the installation data. Additional {1} is required in {0}.
+[2023-11-27 20:08:46.712]: NameResolver - to parse <dummy description>
+[2023-11-27 20:08:48.690]: NameResolver - to parse Insufficient disk space for extracting the installation data. Additional {1} is required in {0}.
+[2023-11-27 20:08:48.922]: NameResolver - to parse Customize Installation
+[2023-11-27 20:08:48.922]: NameResolver - to parse &Select packs and runtimes to install from the list below.
+[2023-11-27 20:08:48.922]: NameResolver - to parse text/plain
+[2023-11-27 20:08:48.922]: NameResolver - to parse Select a component to see its description.
+[2023-11-27 20:08:48.922]: NameResolver - to parse Installation size: {0}
+[2023-11-27 20:08:48.922]: NameResolver - to parse &OK
+[2023-11-27 20:08:48.922]: NameResolver - to parse Cancel
+[2023-11-27 20:08:50.698]: NameResolver - to parse Insufficient disk space for extracting the installation data. Additional {1} is required in {0}.
+[2023-11-27 20:08:52.703]: NameResolver - to parse Insufficient disk space for extracting the installation data. Additional {1} is required in {0}.
+[2023-11-27 20:08:52.780]: NameResolver - to parse <html><h2 style="color: #FF8E00; bold">Welcome to the Apache NetBeans IDE 19 Installer</h2>
+[2023-11-27 20:08:52.780]: NameResolver - to parse </html>
+[2023-11-27 20:08:52.780]: NameResolver - to parse text/html
+[2023-11-27 20:08:52.783]: NameResolver - to parse <html>
+[2023-11-27 20:08:52.783]: NameResolver - to parse The installer will install the NetBeans IDE with the following packs and runtimes.<br>Click Customize to select the packs and runtimes to install.<br><br>
+[2023-11-27 20:08:52.793]: NameResolver - to parse text/html
+[2023-11-27 20:08:52.793]: NameResolver - to parse <html>
+[2023-11-27 20:08:52.793]: NameResolver - to parse {0}<br>
+[2023-11-27 20:08:52.803]: NameResolver - to parse {0}<br>
+[2023-11-27 20:08:52.803]: NameResolver - to parse {0}<br>
+[2023-11-27 20:08:52.803]: NameResolver - to parse {0}<br>
+[2023-11-27 20:08:52.803]: NameResolver - to parse {0}<br>
+[2023-11-27 20:08:52.803]: NameResolver - to parse </html>
+[2023-11-27 20:08:52.803]: NameResolver - to parse text/html
+[2023-11-27 20:08:52.803]: NameResolver - to parse &Customize...
+[2023-11-27 20:08:52.814]: NameResolver - to parse Installation Size: {0}
+[2023-11-27 20:08:52.814]: NameResolver - to parse Insufficient disk space for extracting the installation data. Additional {1} is required in {0}.
+[2023-11-27 20:08:54.712]: NameResolver - to parse Insufficient disk space for extracting the installation data. Additional {1} is required in {0}.
+[2023-11-27 20:08:56.506]: NameResolver - to parse Insufficient disk space for extracting the installation data. Additional {1} is required in {0}.
+[2023-11-27 20:08:56.537]: NameResolver - to parse &Help!
+[2023-11-27 20:08:56.546]: NameResolver - to parse < &Back
+[2023-11-27 20:08:56.546]: NameResolver - to parse &Next >
+[2023-11-27 20:08:56.546]: NameResolver - to parse Cancel
+[2023-11-27 20:08:56.546]: NameResolver - to parse I &accept the terms in the license agreement
+[2023-11-27 20:08:56.546]: NameResolver - to parse org/netbeans/installer/product/components/netbeans-license.txt
+[2023-11-27 20:08:56.546]: NameResolver - to parse $R{org/netbeans/installer/product/components/netbeans-license.txt;UTF-8}
+[2023-11-27 20:08:56.546]: NameResolver - to parse {0}
+[2023-11-27 20:08:56.678]: NameResolver - to parse License Agreement
+[2023-11-27 20:08:56.678]: NameResolver - to parse License Agreement
+[2023-11-27 20:08:56.678]: NameResolver - to parse License Agreement
+[2023-11-27 20:08:56.678]: NameResolver - to parse License Agreement
+[2023-11-27 20:08:56.678]: NameResolver - to parse Please read the following license agreement carefully.
+[2023-11-27 20:08:56.867]: NameResolver - to parse License Agreement
+[2023-11-27 20:08:56.869]: NameResolver - to parse Please read the following license agreement carefully.
+[2023-11-27 20:09:00.238]: NameResolver - to parse &Help!
+[2023-11-27 20:09:00.238]: NameResolver - to parse < &Back
+[2023-11-27 20:09:00.238]: NameResolver - to parse &Next >
+[2023-11-27 20:09:00.238]: NameResolver - to parse Cancel
+[2023-11-27 20:09:00.238]: NameResolver - to parse <html><h2 style="color: #FF8E00; bold">Welcome to the Apache NetBeans IDE 19 Installer</h2>
+[2023-11-27 20:09:00.238]: NameResolver - to parse </html>
+[2023-11-27 20:09:00.238]: NameResolver - to parse text/html
+[2023-11-27 20:09:00.248]: NameResolver - to parse <html>
+[2023-11-27 20:09:00.248]: NameResolver - to parse The installer will install the NetBeans IDE with the following packs and runtimes.<br>Click Customize to select the packs and runtimes to install.<br><br>
+[2023-11-27 20:09:00.248]: NameResolver - to parse text/html
+[2023-11-27 20:09:00.248]: NameResolver - to parse <html>
+[2023-11-27 20:09:00.248]: NameResolver - to parse {0}<br>
+[2023-11-27 20:09:00.248]: NameResolver - to parse {0}<br>
+[2023-11-27 20:09:00.248]: NameResolver - to parse {0}<br>
+[2023-11-27 20:09:00.248]: NameResolver - to parse {0}<br>
+[2023-11-27 20:09:00.248]: NameResolver - to parse {0}<br>
+[2023-11-27 20:09:00.248]: NameResolver - to parse </html>
+[2023-11-27 20:09:00.258]: NameResolver - to parse text/html
+[2023-11-27 20:09:00.258]: NameResolver - to parse &Customize...
+[2023-11-27 20:09:00.270]: NameResolver - to parse Installation Size: {0}
+[2023-11-27 20:09:00.270]: NameResolver - to parse Insufficient disk space for extracting the installation data. Additional {1} is required in {0}.
+[2023-11-27 20:09:00.300]: NameResolver - to parse <dummy description>
+[2023-11-27 20:09:00.318]: NameResolver - to parse Insufficient disk space for extracting the installation data. Additional {1} is required in {0}.
+[2023-11-27 20:09:02.322]: NameResolver - to parse Insufficient disk space for extracting the installation data. Additional {1} is required in {0}.
+[2023-11-27 20:09:04.328]: NameResolver - to parse Insufficient disk space for extracting the installation data. Additional {1} is required in {0}.
+[2023-11-27 20:09:06.333]: NameResolver - to parse Insufficient disk space for extracting the installation data. Additional {1} is required in {0}.
+[2023-11-27 20:09:08.339]: NameResolver - to parse Insufficient disk space for extracting the installation data. Additional {1} is required in {0}.
+[2023-11-27 20:09:10.342]: NameResolver - to parse Insufficient disk space for extracting the installation data. Additional {1} is required in {0}.
+[2023-11-27 20:09:11.012]: NameResolver - to parse &Select packs and runtimes to install from the list below.
+[2023-11-27 20:09:11.012]: NameResolver - to parse text/plain
+[2023-11-27 20:09:11.012]: NameResolver - to parse Select a component to see its description.
+[2023-11-27 20:09:11.012]: NameResolver - to parse Installation size: {0}
+[2023-11-27 20:09:11.012]: NameResolver - to parse &OK
+[2023-11-27 20:09:11.012]: NameResolver - to parse Cancel
+[2023-11-27 20:09:12.352]: NameResolver - to parse Insufficient disk space for extracting the installation data. Additional {1} is required in {0}.
+[2023-11-27 20:09:14.356]: NameResolver - to parse Insufficient disk space for extracting the installation data. Additional {1} is required in {0}.
+[2023-11-27 20:09:16.359]: NameResolver - to parse Insufficient disk space for extracting the installation data. Additional {1} is required in {0}.
+[2023-11-27 20:09:18.360]: NameResolver - to parse Insufficient disk space for extracting the installation data. Additional {1} is required in {0}.
+[2023-11-27 20:09:19.145]: NameResolver - to parse <html><h2 style="color: #FF8E00; bold">Welcome to the Apache NetBeans IDE 19 Installer</h2>
+[2023-11-27 20:09:19.145]: NameResolver - to parse </html>
+[2023-11-27 20:09:19.145]: NameResolver - to parse text/html
+[2023-11-27 20:09:19.153]: NameResolver - to parse <html>
+[2023-11-27 20:09:19.153]: NameResolver - to parse The installer will install the NetBeans IDE with the following packs and runtimes.<br>Click Customize to select the packs and runtimes to install.<br><br>
+[2023-11-27 20:09:19.153]: NameResolver - to parse text/html
+[2023-11-27 20:09:19.153]: NameResolver - to parse <html>
+[2023-11-27 20:09:19.153]: NameResolver - to parse {0}<br>
+[2023-11-27 20:09:19.153]: NameResolver - to parse {0}<br>
+[2023-11-27 20:09:19.153]: NameResolver - to parse {0}<br>
+[2023-11-27 20:09:19.153]: NameResolver - to parse {0}<br>
+[2023-11-27 20:09:19.153]: NameResolver - to parse {0}<br>
+[2023-11-27 20:09:19.153]: NameResolver - to parse </html>
+[2023-11-27 20:09:19.153]: NameResolver - to parse text/html
+[2023-11-27 20:09:19.163]: NameResolver - to parse &Customize...
+[2023-11-27 20:09:19.163]: NameResolver - to parse Installation Size: {0}
+[2023-11-27 20:09:19.163]: NameResolver - to parse Insufficient disk space for extracting the installation data. Additional {1} is required in {0}.
+[2023-11-27 20:09:20.369]: NameResolver - to parse Insufficient disk space for extracting the installation data. Additional {1} is required in {0}.
+[2023-11-27 20:09:20.792]: NameResolver - to parse Insufficient disk space for extracting the installation data. Additional {1} is required in {0}.
+[2023-11-27 20:09:20.792]: NameResolver - to parse &Help!
+[2023-11-27 20:09:20.792]: NameResolver - to parse < &Back
+[2023-11-27 20:09:20.792]: NameResolver - to parse &Next >
+[2023-11-27 20:09:20.792]: NameResolver - to parse Cancel
+[2023-11-27 20:09:20.792]: NameResolver - to parse I &accept the terms in the license agreement
+[2023-11-27 20:09:20.792]: NameResolver - to parse org/netbeans/installer/product/components/netbeans-license.txt
+[2023-11-27 20:09:20.792]: NameResolver - to parse $R{org/netbeans/installer/product/components/netbeans-license.txt;UTF-8}
+[2023-11-27 20:09:20.802]: NameResolver - to parse {0}
+[2023-11-27 20:09:20.873]: NameResolver - to parse License Agreement
+[2023-11-27 20:09:20.873]: NameResolver - to parse License Agreement
+[2023-11-27 20:09:20.873]: NameResolver - to parse License Agreement
+[2023-11-27 20:09:20.873]: NameResolver - to parse License Agreement
+[2023-11-27 20:09:20.873]: NameResolver - to parse Please read the following license agreement carefully.
+[2023-11-27 20:09:20.918]: NameResolver - to parse License Agreement
+[2023-11-27 20:09:20.923]: NameResolver - to parse Please read the following license agreement carefully.
+[2023-11-27 20:10:15.560]: NameResolver - to parse C:\Program Files\NetBeans-19
+[2023-11-27 20:10:15.560]: NameResolver - to parse 1.8.0.0.0
+[2023-11-27 20:10:15.560]: NameResolver - to parse 500.0.0
+[2023-11-27 20:10:15.560]: NameResolver - to parse .*
+[2023-11-27 20:10:15.560]: NameResolver - to parse false
+[2023-11-27 20:10:15.560]: NameResolver - to parse false
+[2023-11-27 20:10:15.560]: ... use Java that is already selected for the product: C:\Program Files\Java\jdk-21

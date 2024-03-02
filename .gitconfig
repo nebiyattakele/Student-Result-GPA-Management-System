@@ -1,0 +1,16 @@
+[filter "lfs"]
+	required = true
+	clean = git-lfs clean -- %f
+	smudge = git-lfs smudge -- %f
+	process = git-lfs filter-process
+[core]
+	editor = \"C:\\Users\\nebiy\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\code\" --wait
+[init]
+	default = branch
+	default = branch
+	default = branch
+	default = branch
+	default = branch
+[user]
+	email = nebiyattakele23@gmail.com
+	name = nebiyattakele

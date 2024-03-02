@@ -1,0 +1,173 @@
+[2023-11-28 21:31:20.189]: entering -- org.netbeans.installer.Installer.main():61
+[2023-11-28 21:31:20.193]: initializing the installer engine
+[2023-11-28 21:31:20.193]:     entering -- org.netbeans.installer.Installer.<init>():96
+[2023-11-28 21:31:20.193]:     ... initializing ErrorHandler
+[2023-11-28 21:31:20.196]:     ... end of ErrorHandler initialization
+[2023-11-28 21:31:20.197]:     exiting -- org.netbeans.installer.Installer.<init>():96
+[2023-11-28 21:31:20.198]:     entering -- org.netbeans.installer.Installer.<init>():97
+[2023-11-28 21:31:20.198]:     dumping target system information
+[2023-11-28 21:31:20.198]:         system properties:
+[2023-11-28 21:31:20.202]:             file.encoding => UTF-8
+[2023-11-28 21:31:20.203]:             file.separator => \
+[2023-11-28 21:31:20.203]:             java.class.path => C:\Users\nebiy\AppData\Local\Temp\\NBI01994.tmp\bundle.jar
+[2023-11-28 21:31:20.203]:             java.class.version => 65.0
+[2023-11-28 21:31:20.203]:             java.home => C:\Program Files\Java\jdk-21
+[2023-11-28 21:31:20.204]:             java.io.tmpdir => C:\Users\nebiy\AppData\Local\Temp\
+[2023-11-28 21:31:20.204]:             java.library.path => C:\Program Files\Java\jdk-21\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Program Files\Common Files\Oracle\Java\javapath;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\Java\jdk-21\bin;C:\Program Files\nodejs\;C:\ProgramData\chocolatey\bin;C:\Program Files\Git\cmd;C:\Users\nebiy\AppData\Local\Microsoft\WindowsApps;C:\Users\nebiy\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\nebiy\AppData\Local\GitHubDesktop\bin;C:\Users\nebiy\AppData\Roaming\npm;.
+[2023-11-28 21:31:20.204]:             java.runtime.name => Java(TM) SE Runtime Environment
+[2023-11-28 21:31:20.204]:             java.runtime.version => 21.0.1+12-LTS-29
+[2023-11-28 21:31:20.204]:             java.specification.name => Java Platform API Specification
+[2023-11-28 21:31:20.204]:             java.specification.vendor => Oracle Corporation
+[2023-11-28 21:31:20.204]:             java.specification.version => 21
+[2023-11-28 21:31:20.204]:             java.vendor => Oracle Corporation
+[2023-11-28 21:31:20.204]:             java.vendor.url => https://java.oracle.com/
+[2023-11-28 21:31:20.204]:             java.vendor.url.bug => https://bugreport.java.com/bugreport/
+[2023-11-28 21:31:20.204]:             java.version => 21.0.1
+[2023-11-28 21:31:20.204]:             java.version.date => 2023-10-17
+[2023-11-28 21:31:20.206]:             java.vm.compressedOopsMode => Zero based
+[2023-11-28 21:31:20.206]:             java.vm.info => mixed mode, sharing
+[2023-11-28 21:31:20.207]:             java.vm.name => Java HotSpot(TM) 64-Bit Server VM
+[2023-11-28 21:31:20.207]:             java.vm.specification.name => Java Virtual Machine Specification
+[2023-11-28 21:31:20.207]:             java.vm.specification.vendor => Oracle Corporation
+[2023-11-28 21:31:20.207]:             java.vm.specification.version => 21
+[2023-11-28 21:31:20.208]:             java.vm.vendor => Oracle Corporation
+[2023-11-28 21:31:20.208]:             java.vm.version => 21.0.1+12-LTS-29
+[2023-11-28 21:31:20.208]:             jdk.debug => release
+[2023-11-28 21:31:20.208]:             line.separator => 
+[2023-11-28 21:31:20.209]:             native.encoding => Cp1252
+[2023-11-28 21:31:20.209]:             netbeans.default_cachedir_root => C:\Users\nebiy\AppData\Local\NetBeans\Cache
+[2023-11-28 21:31:20.210]:             netbeans.default_userdir_root => C:\Users\nebiy\AppData\Roaming\NetBeans
+[2023-11-28 21:31:20.210]:             os.arch => amd64
+[2023-11-28 21:31:20.210]:             os.name => Windows 11
+[2023-11-28 21:31:20.210]:             os.version => 10.0
+[2023-11-28 21:31:20.210]:             path.separator => ;
+[2023-11-28 21:31:20.210]:             stderr.encoding => Cp1252
+[2023-11-28 21:31:20.211]:             stdout.encoding => Cp1252
+[2023-11-28 21:31:20.211]:             sun.arch.data.model => 64
+[2023-11-28 21:31:20.211]:             sun.boot.library.path => C:\Program Files\Java\jdk-21\bin
+[2023-11-28 21:31:20.211]:             sun.cpu.endian => little
+[2023-11-28 21:31:20.211]:             sun.cpu.isalist => amd64
+[2023-11-28 21:31:20.211]:             sun.io.unicode.encoding => UnicodeLittle
+[2023-11-28 21:31:20.211]:             sun.java.command => org.netbeans.installer.Installer
+[2023-11-28 21:31:20.211]:             sun.java.launcher => SUN_STANDARD
+[2023-11-28 21:31:20.211]:             sun.jnu.encoding => Cp1252
+[2023-11-28 21:31:20.211]:             sun.management.compiler => HotSpot 64-Bit Tiered Compilers
+[2023-11-28 21:31:20.211]:             sun.os.patch.level => 
+[2023-11-28 21:31:20.212]:             user.country => US
+[2023-11-28 21:31:20.212]:             user.dir => C:\Users\nebiy\Downloads
+[2023-11-28 21:31:20.212]:             user.home => C:\Users\nebiy
+[2023-11-28 21:31:20.212]:             user.language => en
+[2023-11-28 21:31:20.212]:             user.name => Nebiyat
+[2023-11-28 21:31:20.213]:             user.script => 
+[2023-11-28 21:31:20.213]:             user.timezone => Africa/Addis_Ababa
+[2023-11-28 21:31:20.213]:             user.variant => 
+[2023-11-28 21:31:20.213]:     ... end of target system information
+[2023-11-28 21:31:20.213]:     exiting -- org.netbeans.installer.Installer.<init>():97
+[2023-11-28 21:31:20.282]:     loading jni library
+[2023-11-28 21:31:20.283]:         library resource path: native/jnilib/windows/windows-x64.dll
+[2023-11-28 21:31:20.432]:         library file path: C:\Users\nebiy\AppData\Local\Temp\nbi-8441567244464625539.tmp
+[2023-11-28 21:31:20.443]:         ... successfully loaded the library
+[2023-11-28 21:31:20.448]:     entering -- org.netbeans.installer.Installer.<init>():102
+[2023-11-28 21:31:20.448]:     parsing command-line arguments
+[2023-11-28 21:31:20.452]:         ... no command line arguments were specified
+[2023-11-28 21:31:20.452]:     ... finished parsing command line arguments
+[2023-11-28 21:31:20.452]:     exiting -- org.netbeans.installer.Installer.<init>():102
+[2023-11-28 21:31:20.452]:     entering -- org.netbeans.installer.Installer.<init>():103
+[2023-11-28 21:31:20.452]:     loading engine properties
+[2023-11-28 21:31:20.452]:         loading engine properties
+[2023-11-28 21:31:20.457]:             loading nbi.wizard.ui.swing.frame.width.default => 600
+[2023-11-28 21:31:20.457]:             loading nbi.wizard.ui.swing.frame.width.gtk => 704
+[2023-11-28 21:31:20.458]:             loading nbi.wizard.ui.swing.frame.head.right.image => resource:org/netbeans/installer/wizard/wizard-description-background.png
+[2023-11-28 21:31:20.458]:             loading nbi.wizard.ui.swing.frame.minimum.width.nimbus => 624
+[2023-11-28 21:31:20.458]:             loading nbi.wizard.ui.swing.frame.minimum.height.win.xp => 450
+[2023-11-28 21:31:20.458]:             loading nbi.wizard.ui.swing.frame.minimum.height.nimbus => 512
+[2023-11-28 21:31:20.458]:             loading nbi.wizard.ui.swing.frame.title.prefix => Apache NetBeans IDE Installer
+[2023-11-28 21:31:20.458]:             loading nbi.wizard.ui.swing.frame.width.nimbus => 624
+[2023-11-28 21:31:20.458]:             loading nbi.wizard.ui.swing.frame.width.win.xp => 600
+[2023-11-28 21:31:20.459]:             loading nbi.overall.license.jdk5.resource => org/netbeans/installer/product/components/netbeans-license-jdk5.txt
+[2023-11-28 21:31:20.459]:             loading nbi.wizard.ui.swing.frame.minimum.height.win.classic => 442
+[2023-11-28 21:31:20.460]:             loading nbi.overall.license.jtb.resource => org/netbeans/installer/product/components/netbeans-license-jtb.txt
+[2023-11-28 21:31:20.460]:             loading nbi.wizard.ui.swing.frame.height.motif => 470
+[2023-11-28 21:31:20.460]:             loading nbi.wizard.ui.swing.frame.minimum.width.default => 600
+[2023-11-28 21:31:20.460]:             loading nbi.wizard.ui.swing.frame.height.aqua => 480
+[2023-11-28 21:31:20.460]:             loading nbi.wizard.ui.swing.frame.minimum.width.win.xp => 600
+[2023-11-28 21:31:20.460]:             loading nbi.overall.license.jdk6.resource => org/netbeans/installer/product/components/netbeans-license-jdk6.txt
+[2023-11-28 21:31:20.460]:             loading nbi.wizard.ui.swing.frame.minimum.height.aqua => 480
+[2023-11-28 21:31:20.460]:             loading nbi.wizard.ui.swing.frame.minimum.height.default => 500
+[2023-11-28 21:31:20.460]:             loading nbi.overall.license.mysql.resource => org/netbeans/installer/product/components/netbeans-license-mysql.txt
+[2023-11-28 21:31:20.460]:             loading nbi.product.suggest.install => true
+[2023-11-28 21:31:20.461]:             loading nbi.wizard.ui.swing.frame.icon => resource:org/netbeans/installer/wizard/wizard-icon.png
+[2023-11-28 21:31:20.461]:             loading nbi.wizard.ui.swing.frame.width.aqua => 640
+[2023-11-28 21:31:20.461]:             loading nbi.wizard.ui.swing.frame.minimum.height.motif => 470
+[2023-11-28 21:31:20.461]:             loading nbi.wizard.ui.swing.frame.minimum.height.gtk => 528
+[2023-11-28 21:31:20.461]:             loading nbi.product.remove.corrupted.products.silently => true
+[2023-11-28 21:31:20.462]:             loading nbi.wizard.ui.swing.frame.width.motif => 624
+[2023-11-28 21:31:20.462]:             loading nbi.wizard.ui.swing.frame.minimum.width.win.classic => 588
+[2023-11-28 21:31:20.462]:             loading nbi.wizard.ui.swing.welcome.left.bottom.image => resource:org/netbeans/installer/wizard/components/panels/netbeans/resources/welcome-left-bottom.png
+[2023-11-28 21:31:20.462]:             loading nbi.macosx.application.directory.name => NetBeans IDE Installer
+[2023-11-28 21:31:20.462]:             loading nbi.overall.license.resource => org/netbeans/installer/product/components/netbeans-license.txt
+[2023-11-28 21:31:20.462]:             loading nbi.wizard.ui.swing.frame.height.gtk => 528
+[2023-11-28 21:31:20.462]:             loading nbi.wizard.ui.swing.frame.minimum.width.metal => 624
+[2023-11-28 21:31:20.462]:             loading nbi.wizard.ui.swing.frame.minimum.width.motif => 624
+[2023-11-28 21:31:20.462]:             loading nbi.wizard.ui.swing.frame.height.metal => 470
+[2023-11-28 21:31:20.462]:             loading nbi.wizard.ui.swing.frame.minimum.width.gtk => 704
+[2023-11-28 21:31:20.462]:             loading nbi.junit.license.resource => org/netbeans/installer/product/components/junit-license.txt
+[2023-11-28 21:31:20.462]:             loading nbi.wizard.ui.swing.frame.width.metal => 624
+[2023-11-28 21:31:20.462]:             loading nbi.wizard.ui.swing.frame.height.default => 500
+[2023-11-28 21:31:20.462]:             loading nbi.wizard.ui.swing.frame.height.win.classic => 442
+[2023-11-28 21:31:20.462]:             loading nbi.wizard.ui.swing.frame.height.win.xp => 450
+[2023-11-28 21:31:20.463]:             loading nbi.wizard.ui.swing.frame.height.nimbus => 512
+[2023-11-28 21:31:20.463]:             loading nbi.overall.license.javafx.resource => org/netbeans/installer/product/components/netbeans-license-javafx.txt
+[2023-11-28 21:31:20.463]:             loading nbi.wizard.ui.swing.frame.title.pattern => {0}
+[2023-11-28 21:31:20.463]:             loading nbi.wizard.ui.swing.frame.width.win.classic => 588
+[2023-11-28 21:31:20.463]:             loading nbi.wizard.ui.swing.frame.minimum.height.metal => 470
+[2023-11-28 21:31:20.463]:             loading nbi.wizard.ui.swing.frame.minimum.width.aqua => 640
+[2023-11-28 21:31:20.463]:     ... finished loading engine properties
+[2023-11-28 21:31:20.463]:     exiting -- org.netbeans.installer.Installer.<init>():103
+[2023-11-28 21:31:20.463]:     initializing the local directory
+[2023-11-28 21:31:20.464]:         ... custom local directory was not specified, using the default
+[2023-11-28 21:31:20.464]:         ... local directory: C:\Users\nebiy\.nbi
+[2023-11-28 21:31:20.465]:     ... finished initializing local directory
+[2023-11-28 21:31:20.507]:     entering -- org.netbeans.installer.Installer.<init>():109
+[2023-11-28 21:31:20.507]:     ... initializing DownloadManager
+[2023-11-28 21:31:20.516]:         file not exist, queue is empty!
+[2023-11-28 21:31:20.525]:     ... end of initializing DownloadManager
+[2023-11-28 21:31:20.525]:     exiting -- org.netbeans.installer.Installer.<init>():109
+[2023-11-28 21:31:20.525]:     entering -- org.netbeans.installer.Installer.<init>():110
+[2023-11-28 21:31:20.525]:     ... initializing Registry
+[2023-11-28 21:31:20.540]:     ... end of initializing ErrorHandler
+[2023-11-28 21:31:20.540]:     exiting -- org.netbeans.installer.Installer.<init>():110
+[2023-11-28 21:31:20.540]:     entering -- org.netbeans.installer.Installer.<init>():111
+[2023-11-28 21:31:20.540]:     ... initializing Wizard
+[2023-11-28 21:31:21.315]:         ... loading registry from resource:data/registry.xml
+[2023-11-28 21:31:21.572]:         entering -- org.netbeans.installer.product.Registry.loadProductRegistry():982
+[2023-11-28 21:31:21.575]:         validating previous installations
+[2023-11-28 21:31:21.577]:         ... validating installations finished
+[2023-11-28 21:31:21.578]:         exiting -- org.netbeans.installer.product.Registry.loadProductRegistry():982
+[2023-11-28 21:31:21.621]:         Can`t load message in bundle org.netbeans.installer.wizard.components.panels.netbeans.Bundle for key NPrISP.installation.folders using [jdk.internal.loader.ClassLoaders$AppClassLoader@70dea4e] classloader
+[2023-11-28 21:31:21.663]:     ... end of initializing Wizard
+[2023-11-28 21:31:21.664]:     exiting -- org.netbeans.installer.Installer.<init>():111
+[2023-11-28 21:31:21.664]:     creating lock file
+[2023-11-28 21:31:21.666]:         ... lock file already exists at C:\Users\nebiy\.nbi\.nbilock
+[2023-11-28 21:31:21.666]:         ... to skip lock file check run installer with --ignore-lock argument
+[2023-11-28 21:31:21.689]:         ... initializing look and feel
+[2023-11-28 21:31:21.693]:             ... custom look and feel class name was not specified, using system default
+[2023-11-28 21:31:22.100]:             ... class name: com.sun.java.swing.plaf.windows.WindowsLookAndFeel
+[2023-11-28 21:31:22.102]:             ... get installed L&Fs
+[2023-11-28 21:31:22.382]:             ... set specified L&F
+[2023-11-28 21:31:22.564]:             ... check headless
+[2023-11-28 21:31:22.565]:             ... creating JFileChooser object to check possible issues with UI
+[2023-11-28 21:31:26.154]:             ... getting default Toolkit to check possible issues with UI
+[2023-11-28 21:31:26.154]:             ... creating JProgressBar object to check possible issues with UI
+[2023-11-28 21:31:26.160]:             ... all UI checks done
+[2023-11-28 21:31:26.160]:             ... L&F is set
+[2023-11-28 21:31:26.161]:         ... initializing L&F finished
+[2023-11-28 21:31:26.162]:         ... showing Yes/No dialog
+[2023-11-28 21:31:26.163]:             title: NetBeans Installer lock file exists
+[2023-11-28 21:31:26.163]:             message: The installer lock file exists at C:\Users\nebiy\.nbi\.nbilock
+[2023-11-28 21:31:26.163]:             
+[2023-11-28 21:31:26.163]:             It means that either another instance of the installer is already running or the previous installation was not finished correctly.
+[2023-11-28 21:31:26.163]:             It is not recommended that you run multiple instances at the same time since it can result in installer data corruption.
+[2023-11-28 21:31:26.163]:             
+[2023-11-28 21:31:26.163]:             If you are sure that no other instance is running at the moment, click "Yes" to proceed otherwise click "No" to exit the installer.
+[2023-11-28 21:33:19.395]:         ... dialog closed, choice : no
